@@ -1,0 +1,1 @@
+(GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_translated_cds:0.072987,(GCF_034140825.1_ASM3414082v1_translated_cds:0.111071,((our_annotation_prots:0.00156285,GCF_904849725.1_MorexV3_pseudomolecules_assembly_translated_cds:0.00132263)1:0.0290121,GCF_018294505.1_IWGSC_CS_RefSeq_v2.1_translated_cds:0.0224182)1:0.101474)1:0.072987);

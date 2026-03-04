@@ -1,0 +1,6 @@
+	GCF_018294505.1_IWGSC_CS_RefSeq_v2.1_translated_cds	GCF_034140825.1_ASM3414082v1_translated_cds	GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_translated_cds	GCF_904849725.1_MorexV3_pseudomolecules_assembly_translated_cds	our_annotation_prots
+GCF_018294505.1_IWGSC_CS_RefSeq_v2.1_translated_cds	0.0	1301.0	1305.0	5289.0	2684.0
+GCF_034140825.1_ASM3414082v1_translated_cds	1301.0	0.0	7187.0	10281.0	9284.0
+GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_translated_cds	1305.0	7187.0	0.0	7507.0	6168.0
+GCF_904849725.1_MorexV3_pseudomolecules_assembly_translated_cds	5289.0	10281.0	7507.0	0.0	17793.0
+our_annotation_prots	2684.0	9284.0	6168.0	17793.0	0.0
